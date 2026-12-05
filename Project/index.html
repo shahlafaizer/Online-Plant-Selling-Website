@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complete Responsive Plant Selling Website Design</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <!-- Custom CSS file link -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<style>
+    @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;1,400&display=swap");
+
+:root {
+  --green: #3a9943;
+}
+
+* {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  transition: all .2s linear;
+}
+
+*::selection {
+  background: var(--green);
+  color: #fff;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+
+section {
+  padding: 1.5rem 9%;
+}
+
+.heading{
+  font-size: 3rem;
+  color: #444;
+  padding-left: 1rem;
+  border-left: .4rem solid var(--green);
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  
+
+}
+
+/**/
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 3rem;
+  background: var(--green);
+  color: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+/**/
+
+.header-1,
+.header-2,
+.header-3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 9%;
+  background: var(--green);
+}
+
+.header-1 {
+  border-bottom: .1rem solid rgba(255, 255, 255, .2);
+}
+
+.header-3 {
+  background: #fff;
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+  position: relative;
+  z-index: 10000;
+}
+
+.header-1 span {
+  font-weight: lighter;
+  color: #fff;
+  font-size: 1.7rem;
+}
+
+.header-1 a {
+  padding: 0 .7rem;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.header-1 a:hover {
+  color: yellow;
+}
+
+.header-2 .logo {
+  font-weight: bolder;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.header-2 .logo i {
+  color: yellow;
+}
+
+.header-2 .search-bar-container {
+  display: flex;
+  align-items: center;
+  width: 50rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, .2);
+  border-radius: .5rem;
+}
+
+.header-2 .search-bar-container #search-bar {
+  width: 100%;
+  background: none;
+  text-transform: none;
+  color: #fff;
+  font-size: 1.7rem;
+}
+
+.header-2 .search-bar-container #search-bar::placeholder {
+  text-transform: capitalize;
+  color: #ddd;
+}
+
+.header-2 .search-bar-container label {
+  color: #fff;
+  cursor: pointer;
+  font-size: 2rem;
+  padding: 0 .5rem;
+}
+
+.header-2 .search-bar-container label:hover {
+  color: yellow;
+}
+
+.header-3 .navbar a {
+  color: #333;
+  font-size: 2rem;
+  margin-right: 2rem;
+}
+
+.header-3 .icons a {
+  color: #333;
+  font-size: 2.5rem;
+  margin-left: 2rem;
+}
+
+.header-3 a:hover {
+  color: var(--green);
+}
+
+#menu-bar {
+  font-size: 3rem;
+  color: #666;
+  border: .1rem solid #666;
+  border-radius: .5rem;
+  padding: .5rem 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+.header-3.active{
+  position: fixed;
+  top: 0; left: 0; right: 0;
+}
+
+.home {
+  padding-top: 0%;
+}
+/*Done*/
+
+
+
+
+
+
+
+.home .home-slider {
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+  border: 1rem solid rgba(0, 0, 0, .3);
+  border-top: 0;
+}
+
+.home .home-slider .box {
+  background-size: cover !important;
+  background-position: center !important;
+  min-height: 55rem;
+  position: relative;
+}
+
+.home .home-slider .box .content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  max-width: 50rem;
+}
+
+.home .home-slider .box .content span {
+  font-size: 3rem;
+  color: #444;
+}
+
+.home .home-slider .box .content h3 {
+  font-size: 6rem;
+  color: #333;
+  padding: 0.5rem 0;
+}
+
+.banner-container{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 1.5rem;
+}
+
+.banner-container .banner{
+   flex:1 1 40rem;
+   height: 25rem;
+   border: 0.5rem solid rgba(0, 0, 0, .3);
+   box-shadow: 0,5rem 1rem rgba(0, 0, 0, .1);
+   overflow: hidden;
+   position: relative;
+}
+
+.banner-container .content{
+  position: absolute;
+  top: 50%; left: 4%;
+  transform: translateY(-50%);
+}
+
+.banner-container .banner img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+
+}
+
+.banner-container .banner .content span{
+  color: #666;
+  font-size: 1.7rem;
+
+}
+
+.banner-container .banner .content span h3{
+  color: dzzzz;
+  font-size: 3rem;
+  
+}
+
+.banner-container .banner:hover img{
+  transform: scale(1.2);
+  
+}
+
+.category .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+}
+
+.category .box-container .box{
+  position: relative;
+  flex: 1 1 23rem;
+  height: 35rem;
+  overflow: hidden;
+  border: .1rem solid rgba(0, 0, 0, .3);
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+  
+}
+
+.category .box-container .box img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+
+}
+
+.category .box-container .box .content{
+   position: absolute;
+   bottom: -5.5rem;
+   background: #fff;
+   border-top: .1rem solid rgba(0, 0, 0, .3);
+   text-align: center;
+   padding: .5rem 0;
+   width: 100%;
+
+}
+
+.category .box-container .box:hover .content{
+    bottom:0 ;
+
+}
+
+
+.category .box-container .box .content h3{
+    color: #333;
+    font-size: 2.5rem;
+    padding: .5rem 0;
+}
+
+.category .box-container .box .content .btn{
+    margin-bottom: 1.3rem;
+}
+
+.product .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.product .box-container .box{
+  flex: 1 1 30rem;
+  border: .1rem solid rgba(0, 0, 0, .3);
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.product .box-container .box img{
+  height: 30rem;
+  width: 100%;
+  border-bottom: .1rem solid rgba(0, 0, 0, .3);
+  object-fit: cover;
+
+}
+
+.product .box-container .box .discount{
+  position: absolute;
+  top: 1rem; left: 1rem;
+  background: rgba(0, 255, 0, .1);
+  color: var(--green);
+  font-size: 2rem;
+  padding:.5rem 1rem ;
+}
+
+.product .box-container .box .icons{
+  position: absolute;
+  top: 1rem; right: -8rem;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 5rem;
+  padding: .5rem;
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+
+}
+
+.product .box-container .box:hover .icons{
+  right: 1rem;
+
+}
+
+.product .box-container .box  .icons a{
+  height: 4rem;
+  width: 4rem;
+  line-height: 4rem;
+  font-size: 1.5rem;
+  color: #333;
+  border-radius: 5rem;
+  margin: .1rem;
+
+}
+
+.product .box-container .box  .icons a:hover{
+  color: #fff;
+  background: var(--green); 
+
+}
+
+.product .box-container .box h3{
+  color: #333;
+  font-size: 2.5rem;
+  padding: 1rem 0;
+}
+.product .box-container .box .stars i{
+  color: gold;
+  font-size: 2rem;
+
+ }
+
+.product .box-container .box .quantity{
+  padding: 1rem;
+} 
+
+.product .box-container .box .quantity span{
+  font-size: 20px;
+  
+}
+
+.product .box-container .box .quantity input{
+  font-size: 2rem ;
+  padding: .5rem;
+  text-align: center;
+  background: rgba(0, 0, 0, .1);
+
+}
+
+.product .box-container .box .price{
+  font-weight:bolder ;
+  color: var(--green);
+  font-size: 2rem;
+
+}
+.product .box-container .box .price span{
+  text-decoration: line-through;
+  color: #999;
+  font-size: 1.5rem;
+
+}
+.product .box-container .box .btn{
+  display:block ;
+  margin: 2rem;
+  
+}
+
+.icons-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 100%;
+}
+
+.icons-container .icon{
+  padding: 2rem 0;
+  display: justify;
+  align-items: center;
+  flex: 1 1 25rem;
+}
+
+.icons-container .icon  .content{
+  padding-left: 2rem;
+  
+}
+
+.icons-container .icon .content h3{
+  font-size: 2rem;
+  color: var(--green);
+
+}
+
+.icons-container .icon .content p{
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.deal .row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.deal .row .image{
+  flex: 1 1 40rem;
+
+}
+
+.deal .row .image img{
+  width: 75%; 
+  height: auto;
+
+}
+
+.deal .row .content{
+  flex: 1 1 40rem;
+}
+
+.deal .row .content .title{
+  font-size: 3.5rem;
+  color: #333;
+
+}
+
+.deal .row .content p{
+  font-size: 1.5rem;
+  color: #666;
+  padding: 1rem 0;
+}
+
+.deal .row .content .count-down{
+  display: flex;
+  padding: 1rem 0;
+  gap: 1.5rem;
+}
+
+.deal .row .content .count-down .box{
+  width:9rem ;
+  text-align: center;
+  border: .1rem solid rgba(0, 0, 0, .3);
+}
+
+.deal .row .content  .count-down .box h3{
+  font-size: 5rem;
+  color: #333;
+}
+
+.deal .row .content .count-down .box span{
+  font-size: 1.7rem;
+  color: #fff;
+  display: block; 
+  background: #666;
+  padding:.5rem ;
+}
+
+
+.contact .row{
+  display: flex;
+  flex-wrap: wrap;
+  border: .1rem solid rgba(0, 0, 0, .3);
+}
+
+.contact .row .map{
+  width: 100%;
+  flex: 1 1 40rem ;
+}
+
+.contact .row form{
+  padding: 2rem;
+  flex: 1 1 40rem;
+}
+
+.contact .row form .inputBox{
+  position: relative;
+}
+
+.contact .row form .inputBox input, .contact .row .inputBox textarea{
+  width: 100%;
+  border-bottom: .1rem solid rgba(0, 0, 0, .3);
+  padding: 1rem 0;
+  margin:1.5rem 0;
+  font-size: 1.7rem;
+  text-transform: none;
+  color: #333;
+}
+
+
+.contact .row form .inputBox textarea{
+  resize: none;
+  height: 15rem;
+}
+
+.contact .row form .inputBox input:focus,
+.contact .row form .inputBox textarea:focus{
+  border-color: var(--green);
+}
+
+.contact .row form .inputBox label{
+  position: absolute;
+  top: 2.3rem; left: 0;
+  font-size: 1.7rem;
+}
+
+.contact .row form .inputBox input:focus ~ label,
+.contact .row form .inputBox textarea:focus ~ label,
+.contact .row form .inputBox input:valid ~ label,
+.contact .row form .inputBox textarea:valid ~ label {
+  top: -0.1rem;
+  font-size: 1.5rem; 
+  color: #666;
+}
+
+.footer .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer .box-container .box{
+  flex: 1 1 25rem;
+}
+
+.footer .box-container .box h3{
+  color: #333;
+  font-size: 2.5rem;
+  padding:  1rem 0;
+}
+
+.footer .box-container .box p{
+  color: #666;
+  font-size: 1.5rem;
+  padding:  1rem 0;
+}
+
+.footer .box-container .box a{
+  display: block;
+  color: #666;
+  font-size: 1.5rem;
+  padding:  1rem 0;
+}
+
+.footer .box-container .box a:hover{
+  text-decoration: underline;
+  color:var(--green)
+}
+
+.footer .box-container .box a{
+  display: block;
+  color: #666;
+  font-size: 1.5rem;
+  padding: 1rem 0;
+}
+
+.footer .box-container .box a:hover{
+  text-decoration: underline;
+  color: var(--green);
+}
+
+.footer .credit{
+  font-size: 2rem;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+  border-top: .1rem solid  rgba(0, 0, 0, .1);
+  text-align: center;
+  font-weight: normal;
+
+}
+
+.footer .credit span{
+  color: var(--green);
+}
+
+.scroll-top{
+  position: fixed;
+  bottom: 7.5rem; right: 2rem;
+  z-index: 1000 ;
+  font-size: 3.5rem;
+  background: rgba(0, 255, 0, .1);
+  color: var(--green);
+  border-radius: .5rem;
+  border: 1rem solid rgba(0, 0, 0, .1);
+  padding: .5rem 1.5rem;
+  display: none;
+}
+
+.scroll-top:hover{
+  background: var(--green);
+} 
+
+
+/* media queries */
+
+@media (max-width: 1200px) {
+  html {
+    font-size: 55%;
+  }
+}
+
+@media (max-width: 991px) {
+
+  .header-1,
+  .header-2,
+  .header-3 {
+    padding: 2rem;
+  }
+
+  .selection{
+
+    padding: 1.5rem;
+
+  }
+
+
+}
+
+@media (max-width: 768px) {
+  #menu-bar {
+    display: initial;
+  }
+
+  .header-3 .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #eee;
+    padding: 1rem 2rem;
+    border-top: .1rem solid rgba(0, 0, 0, .3);
+    clip-path: polygon(0 0, 100% 0, 0 0);
+  }
+  
+  
+  .header-3 .navbar.active{
+    clip-path: polygon(0 0,100% 100%, 0% 100%);
+  }
+
+  .header-3 .navbar {
+    display: block;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border-radius: .5rem;
+    border: .1rem solid rgba(0, 0, 0, .3);
+    background: #fff;
+    text-align: center;
+  }
+
+  .header-2 {
+    flex-flow: column;
+  }
+
+  .header-2 .search-bar-container {
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  
+  .home .home-slider .box{
+    background-position: right !important;
+    z-index: 0;
+    
+  }
+
+  .home .home-slider .box::before{
+    content: '';
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    background: rgba(255, 255, 255, .7);
+
+  }
+
+  .home .home-slider .box .content h3{
+    font-size: 4.5rem;
+
+
+  }
+
+  .header-3 .navbar.active {
+    clip-path: polygon(0 0, 100% 100%, 0 100%);
+  }
+
+  .header-3 .navbar a {
+    margin: 1rem;
+    font-size: 2rem;
+    display: block;
+  }
+}
+
+@media (max-width:450px){
+  
+  
+  html{
+    font-size: 50%;
+  }
+  
+  .header-1{
+    display: none;
+  }
+
+  .deal .row .content .count-down .box{
+    width: 7rem;
+  }
+
+  .deal .row .content .count-down .box h3{
+    font-size: 3rem;
+    padding: 1rem 0 ;
+  }
+
+  .deal .row .content .count-down .box span{
+    font-size: 1.5rem;
+  }
+
+
+}
+</style>
+
+<body>
+    <!-- header section starts -->
+    <header>
+        <div class="header-1">
+            <div class="share">
+                <span>Follow us:</span>
+                <a href="#" class="fab fa-facebook-f"></a>
+                <a href="#" class="fab fa-twitter"></a>
+                <a href="#" class="fab fa-instagram"></a>
+                <a href="#" class="fab fa-linkedin"></a>
+            </div>
+
+            <div class="call">
+                <span>Call us: </span>
+                <a href="#">+123-456-7890</a>
+            </div>
+        </div>
+
+        <div class="header-2">
+            <a href="#" class="logo"> <i class="fas fa-seedling"></i>LOGO</a>
+
+            <form action="" class="search-bar-container">
+                <input type="search" id="search-bar" placeholder="Search here...." />
+                <label for="search-bar" class="fas fa-search"></label>
+            </form>
+        </div>
+
+        <div class="header-3">
+            <div id="menu-bar" class="fas fa-bars"></div>
+
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#category">Category</a>
+                <a href="#product">Product</a>
+                <a href="#deal">Deal</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="icons">
+                <a href="#" class="fas fa-shopping-cart" title="Cart"></a>
+                <a href="#" class="fas fa-heart" title="Wishlist"></a>
+                <a href="signIn.html" title="Sign Up">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- header section ends -->
+
+    <!-- home section starts -->
+
+    <section class="home" id="home">
+
+        <div class="swiper mySwiper  home-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="box" style=" background: url('./images/house_plant.jpg');">
+
+                        <div class="content">
+                            <span>up to 75% off</span>
+                            <h3>Plan Big Sale Special Offer</h3>
+                            <a href="#product"" class="btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="box" style="background: url('./images/latest\ plant\ 30.jpg');">
+
+                        <div class="content">
+                            <span>up to 45% off</span>
+                            <h3>Plants Make People Happy</h3>
+                            <a href="login.html" class="btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="box" style="background: url('./images/nw\ pc\ 9.jpg');">
+
+                        <div class="content">
+                            <span>up to 65% off</span>
+                            <h3>Decorate Your Home Now</h3>
+                            <a href="login.html" class="btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="swiper-pagination"></div>
+    </div>
+    </section>
+
+    <!-- home section ends -->
+
+    <!--banner section starts-->
+
+    <section class="banner-container">
+
+        <div class="banner">
+            <img src="./images/nw pc 42.jpg" alt="">
+            <div class="content">
+                <span> new arrivals</span>
+                <h3>house plants</h3>
+                <a href="#" class="btn">shop now</a>
+
+            </div>
+        </div>
+        <div class="banner">
+            <img src="./images/office plant arrivals.jpg" alt="">
+            <div class="content">
+                <span> new arrivals</span>
+                <h3>office plants</h3>
+                <a href="#" class="btn">shop now</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!--banner section ends-->
+
+    <!--category section starts-->
+
+    <section class="category" id="category">
+
+        <h1 class="heading">shop by category</h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="./images/bonsai category.jpeg" alt="">
+                <div class="content">
+                    <h3>Bonsai</h3>
+                    <a href="#" class="btn">shop now</a>
+
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="./images/house plant category.jpeg" alt="">
+                <div class="content">
+                    <h3>House Plants</h3>
+                    <a href="#" class="btn">shop now</a>
+                </div>
+
+            </div>
+
+            <div class="box">
+                <img src="./images/office plants category.jpeg" alt="">
+                <div class="content">
+                    <h3>Office Plants</h3>
+                    <a href="#" class="btn">shop now</a>
+
+
+                </div>
+
+            </div>
+
+            <div class="box">
+                <img src="./images/gifts plants category.jpeg" alt="">
+                <div class="content">
+                    <h3>Plants for gifts</h3>
+                    <a href="#" class="btn">shop now</a>
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+    <!--category section ends-->
+
+
+
+    <!--product section starts-->
+
+    <section class="product" id="product">
+
+        <h1 class="heading">New products</h1>
+
+        <div class="box-container">
+
+        <div class="box">
+            <span class="discount">-10%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/nw pc 33.jpg" alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+
+        <div class="box">
+            <span class="discount">-25%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/nw pc 35.jpg" alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+        <div class="box">
+            <span class="discount">-7%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/nw pc 32.jpg" alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+        <div class="box">
+            <span class="discount">-4%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/nw pc 31.jpg" alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+        <div class="box">
+            <span class="discount">-13%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/latest product 3 new.jpeg" alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+        <div class="box">
+            <span class="discount">-31%</span>
+            <div class="icons">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-share"></a>
+                <a href="#" class="fas fa-eye"></a>
+
+            </div>
+            <img src="./images/nw pc 28.jpg " alt="">
+            <h3>latest plants</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <div class="quantity">
+                <span > quantity: </span>
+                <input type="number" min="1" max="100" value="1">
+            </div>
+            <div class="price">$14.70<span>$18.20</span></div>
+            <a href="perment.html" class="btn">Buy Now</a>
+        </div>
+
+
+
+        </div>
+
+    </section>
+
+
+    <!--production section ends-->
+
+    <!--icons section starts-->
+  
+    <section class="icons-container">
+
+        <div class="icon">
+            <img src="./images/free shipping new.png" alt="">
+            <div class="content">
+                <h3> free shipping</h3>
+                <p>Free shipping on order</p>
+            </div>
+        </div>
+
+
+        <div class="icon">
+            <img src="./images/money back gurantee icon.png" alt="">
+            <div class="content">
+                <h3> 100% Money Back</h3>
+                <p>You've 30 days to Return</p>
+            </div>
+        </div>
+
+
+        <div class="icon">
+            <img src="./images/payment secure icon.png" alt="">
+            <div class="content">
+                <h3> Payment Secure</h3>
+                <p>100% Secure payment</p>
+            </div>
+        </div>
+
+
+        <div class="icon">
+            <img src="./images/support 2.png" alt="">
+            <div class="content">
+                <h3>Support 24/7</h3>
+                <p>Contact Us anytime</p>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!--icons section ends-->
+
+    <!--Deal section starts-->
+ 
+     <section class="deal" id="deal">
+
+        <h1 class= "heading">deal of the day</h1>
+         
+        <div class="row">
+            <div class="content">
+                <h3 class="title">don't miss the deal</h3>
+                <p>🌿 Bring Nature to Your Home with Our Special Offer 🌿
+
+                    For a limited time only, enjoy our Buy 1 Get 1 Free deal on selected our latest plants. Whether you're looking to brighten up your home, improve air quality, or add a touch of greenery to your garden, we have the perfect plants for you.</p>
+                <div class="count-down">
+                    <div class="box">
+                        <h3 id="day">00</h3>
+                        <span>day</span>
+                    </div>
+                    <div class="box">
+                        <h3 id="hour">00</h3>
+                        <span>hour</span>
+                    </div>
+                    <div class="box">
+                        <h3 id="minute">00</h3>
+                        <span>minute</span>
+                    </div>
+                    <div class="box">
+                        <h3 id="second">00</h3>
+                        <span>second</span>
+                    </div>
+                    
+                </div>
+                <a href="#" class="btn" >check out deal</a>
+            
+            </div>
+            <div class="image">
+                <img src="./images/nw pc 25.jpg" alt="">
+            </div>
+        </div>
+
+    </section> 
+
+    <!--Deal section ends-->
+
+
+
+
+    <!-- contact section start-->
+
+    <section class="contact" id="contact">
+
+    <h1 class="heading">get in touch</h1>  
+    
+    <div class="row">
+
+
+        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30155.34972694308!2d72.84034585424915!3d19.133140348624742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63b76f3de9b%3A0x1e1d1cd27f00b1f8!2sJogeshwari%20East%2C%20Mumbai%2C%20Maharashtra%2C%20India!5e0!3m2!1sen!2slk!4v1729144596057!5m2!1sen!2slk"  allowfullscreen="" loading="lazy" ></iframe>
+   
+        <form action="">
+
+
+            <div class="inputBox">
+                <input type="text" required>
+                <label>name</label>
+            </div>
+            <div class="inputBox">
+                <input type="email" required>
+                <label>email</label>
+            </div>
+            <div class="inputBox">
+                <input type="number" required>
+                <label>number</label>
+            </div>
+            <div class="inputBox">
+                <textarea required name="message" id="message" cols="30" rows="10"></textarea>
+                <label for="message">Message</label>
+            </div>
+
+            <input type="submit" value="send message" class="btn">
+
+
+
+
+
+        </form>
+   
+    </div>
+
+    </section>
+ 
+    <!--contact section end-->
+
+    <!--footer section starts-->
+
+    <section class="footer">
+
+        <div class="box-container">
+
+        <div class="box">
+            <h3>about us</h3>
+            <p>At GreenThumbs, we’re passionate about bringing nature into your home. We offer a wide range of high-quality  plants, carefully selected to brighten any space. 
+            </p>
+        </div>
+        <div class="box">
+            <h3>branch Locations</h3>
+            <a href="#">india</a>
+            <a href="#">USA</a>
+            <a href="#">japan</a>
+            <a href="#">france</a>
+        </div>
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#">home</a>
+            <a href="#">category</a>
+            <a href="#">product</a>
+            <a href="#">deal</a>
+            <a href="#">contact</a>
+        </div>  
+        <div class="box">
+            <h3>follow us</h3>
+            <a href="https://www.facebook.com/login.php/">facebook</a>
+            <a href="https://x.com/i/flow/login">twitter</a>
+            <a href="https://www.instagram.com/accounts/login/?hl=en">instagram</a>
+            <a href="https://www.linkedin.com/company/login/">linkedin</a>
+        </div>    
+
+        </div>
+
+        <h1 class="credit">created by<span> Shahla </span> | all rigths reserved</h1>
+
+    </section>
+ <!--scroll top button-->
+
+ <a href="#home" class="scroll-top fas fa-angle-up "></a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--footer section ends-->
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- custom JS file link -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

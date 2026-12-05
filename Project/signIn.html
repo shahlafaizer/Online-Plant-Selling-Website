@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<style>
+    body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #5cc37f;
+}
+
+.container {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+    position: relative;
+    width: 800px;
+    max-width: 100%;
+    display: flex;
+    overflow: hidden;
+}
+
+.form-container {
+    padding: 50px;
+    background: #ffffff;
+    width: 50%;
+}
+
+.overlay-container {
+    background: linear-gradient(to right, #062843, #5cc37f);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px;
+    width: 50%;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+input {
+    border: 1px solid #dddddd;
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+button {
+    background: #062843;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #98d2af;
+}
+
+.ghost {
+    background: transparent;
+    border: 2px solid #ffffff;
+    padding: 10px 20px;
+}
+</style>
+<body>
+    <div class="container">
+        <div class="form-container sign-in-container">
+            <form action="#">
+                <h1>Sign in</h1>
+                <input type="email" placeholder="Email"  />
+                <input type="password" placeholder="Password"  />
+                <a href="#">Forgot your password?</a> <br>
+                <button type="submit" href="singup.html">Sign In</button></a>
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay">
+                <h1>Hello, Friend!</h1>
+                <p>Enter your personal details and start your journey with us</p>
+                <a href="singup.html"><button class="ghost" id="signUp">Sign Up</button></a>
+            </div>
+        </div>
+    </div>
+    <script>
+
+//       document.getElementById("signUp").addEventListener("click", () => {
+//     alert("Redirecting to sign-up!");
+//     }
+// );  
+//     </script>
+</body>
+</html>
